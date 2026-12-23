@@ -25,15 +25,15 @@
 | Stat | Value |
 |---|---|
 | Rank | Newbie (max: Newbie) |
-| Contest Rating | 761 |
+| Contest Rating | 707 |
 | Max Contest Rating | 862 |
-| Rated Contests | 12 |
-| Problems Solved | 155 |
-| Submissions | 321 |
+| Rated Contests | 13 |
+| Problems Solved | 156 |
+| Submissions | 322 |
 | Friend of | 3 |
 | Contribution | 0 |
 
-*Last updated: 2026-12-22 09:53 UTC*
+*Last updated: 2026-12-23 09:39 UTC*
 <!--CF_STATS_END-->
 
 </div>
